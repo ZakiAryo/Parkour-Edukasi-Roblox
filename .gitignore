@@ -1,0 +1,8 @@
+# Roblox / OS / Editor
+*.rbxl.lock
+*.rbxlx.lock
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
